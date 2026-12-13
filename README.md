@@ -44,3 +44,7 @@ This was a defensive configuration assessment of personally controlled infrastru
 
 ## Previous project
 [Project 01 – Building an Isolated Penetration Testing Lab](https://github.com/dannymps88/penetration-testing-home-lab) documents the virtual lab deployment, network configuration and troubleshooting that established the foundation for this assessment.
+
+## Project 03 – Android Mobile Security Assessment
+
+[Android Mobile Security Assessment & Hardening](https://github.com/dannymps88/android-mobile-security-assessment) extends the portfolio into Android security architecture, application permissions, privacy, account protection and validated configuration hardening.
