@@ -41,3 +41,6 @@ During patch management, web protection blocked a download mirror. I investigate
 
 ## Limitations and ethics
 This was a defensive configuration assessment of personally controlled infrastructure, not a comprehensive penetration test. External reachability, router firmware currency, remote administration, guest isolation and WPA3 availability were not independently verified. An existing gaming-related port forwarding rule remains for review. Inbound firewall behaviour was assessed by configuration inspection, not independent traffic testing. Public documentation excludes personal network identifiers, credentials and raw certificate fingerprints. Evidence consists of sanitised transcriptions and operator observations.
+
+## Previous project
+[Project 01 – Building an Isolated Penetration Testing Lab](https://github.com/dannymps88/penetration-testing-home-lab) documents the virtual lab deployment, network configuration and troubleshooting that established the foundation for this assessment.
